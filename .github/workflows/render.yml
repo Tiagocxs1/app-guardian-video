@@ -37,7 +37,7 @@ jobs:
         run: |
           bunx remotion render src/index.ts GuardianVideo \
             ../out/guardian_oficial.mp4 \
-            --concurrency=4
+            --concurrency=2 --browser-executable=/usr/bin/google-chrome-stable
 
       - name: Upload video artifact
         uses: actions/upload-artifact@v4
